@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lekhana Portfolio</title>
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ICONS -->
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- TYPING EFFECT -->
+
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+
+    <!-- SCROLL ANIMATION -->
+
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+</head>
+
+<body>
+
+    <!-- GLOW BACKGROUND -->
+
+    <div class="circle1"></div>
+    <div class="circle2"></div>
+
+    <!-- NAVBAR -->
+
+    <nav>
+
+        <h2 class="logo">Lekhana</h2>
+
+       <ul>
+
+    <li><a href="#home">Home</a></li>
+
+    <li><a href="#about">About</a></li>
+
+    <li><a href="#projects">Projects</a></li>
+
+    <li><a href="#contact">Contact</a></li>
+
+</ul>
+
+    </nav>
+
+    <!-- HERO SECTION -->
+
+    <section class="hero" id="home">
+
+        <div class="card">
+
+            <!-- LEFT -->
+
+            <div class="left">
+
+                <img src="mypic.jpg" class="profile">
+
+            </div>
+
+            <!-- RIGHT -->
+
+            <div class="content">
+
+                <h1>Lekhana N V</h1>
+
+                <!-- TYPING TEXT -->
+
+                <p class="typing-text">
+
+                    <span id="element"></span>
+
+                </p>
+<button onclick="location.href='#projects'">
+    View Projects
+</button>
+                <a href="finalresume.pdf" download>
+    <button>Download Resume</button>
+</a>
+
+                <!-- SOCIAL ICONS -->
+
+                <div class="icons">
+
+                    <a href="https://linkedin.com/in/lekhana-n-v-59b7502a2" target="_blank">
+    <i class="fa-brands fa-linkedin"></i>
+</a>
+
+                    <a href="https://github.com/lekhananv49-eng" target="_blank">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+
+                    
+<a href="mailto:lekhananv49@gmail.com">
+    <i class="fa-solid fa-envelope"></i>
+</a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ABOUT SECTION -->
+
+    <section class="about" id="about">
+
+        <h2>About Me</h2>
+
+        <div class="about-box">
+
+            Electronics and Communication Engineering student exploring
+            technology, creativity, leadership, and innovative ideas
+            through projects and experiences.
+
+        </div>
+
+    </section>
+    <!-- PROJECTS SECTION -->
+<!-- PROJECTS SECTION -->
+
+<section class="projects" id="projects">
+
+    <h2>Projects</h2>
+
+    <div class="project-container">
+
+        <!-- PROJECT 1 -->
+
+        <div class="project-card">
+
+            <h3>Smart Yoga Trainer</h3>
+
+            <p>
+                Real-time yoga posture guidance and correction system.
+            </p>
+
+        </div>
+
+        <!-- PROJECT 2 -->
+
+        <div class="project-card">
+
+            <h3>Faculty Presence Detector</h3>
+
+            <p>
+                    wireless communication domain project for detecting faculty presence.
+            </p>
+
+        </div>
+
+        <!-- PROJECT 3 -->
+
+        <div class="project-card">
+
+            <h3>Major Project</h3>
+
+            <p>
+               Dynamic Spectrum Sharing based on Deep Reinforcement Learning
+        in Mobile Communication Systems using GNU Radio and SDR
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- JAVASCRIPT -->
+<!-- CONTACT SECTION -->
+
+<section class="contact" id="contact">
+
+    <h2>Contact Me</h2>
+
+    <div class="contact-box">
+
+        <p>📧 Email: lekhananv49@gmail.com</p>
+
+        <p>💼 LinkedIn: linkedin.com/in/lekhana-n-v-59b7502a2</p>
+
+        <p>💻 GitHub: github.com/lekhananv49-eng</p>
+
+    </div>
+
+</section>
+    <script>
+
+        ScrollReveal({
+
+            distance:'80px',
+
+            duration:2000,
+
+            delay:200
+
+        });
+
+        ScrollReveal().reveal('.card',{origin:'top'});
+
+        ScrollReveal().reveal('.about',{origin:'bottom'});
+
+        var typed = new Typed('#element', {
+
+    strings: [
+
+        "ECE'27 | Creator | Innovation | Leadership"
+
+    ],
+
+    typeSpeed:70,
+
+    backSpeed:0,
+
+    smartBackspace:false,
+
+    showCursor:false,
+
+    loop:false
+});
+
+    </script>
+
+</body>
+
+</html>
